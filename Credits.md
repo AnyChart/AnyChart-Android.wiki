@@ -29,8 +29,9 @@ chart.getCredits().setUrl("https://www.anychart.com/buy/");
 
 Logo picture can be adjusted as well. Use ```logoScr()``` method to set custom image.
 
-var credits = chart.credits();
-credits.logoSrc("https://static.anychart.com/images/github.png");
+```java
+chart.getCredits().setLogoSrc("https://static.anychart.com/images/github.png");
+```
 
 ### Disable
 
