@@ -11,7 +11,7 @@ chart.getCredits().setText("Company");
 
 ### Tooltip
 
-Tooltip is shown when a credits is hovered. It can be adjusted with ```alt()``` method.
+Tooltip is shown when a credits is hovered. It can be adjusted with ```setAlt()``` method.
 
 ```java
 chart.getCredits().setAlt("Custom tooltip");
@@ -19,7 +19,7 @@ chart.getCredits().setAlt("Custom tooltip");
 
 ### URL
 
-Credits acts as a link. By default it references to AnyChart Site. You can change it using ```url()``` method.
+Credits acts as a link. By default it references to [AnyChart Site](https://www.anychart.com/). You can change it using ```setUrl()``` method.
 
 ```java
 chart.getCredits().setUrl("https://www.anychart.com/buy/");
@@ -27,7 +27,7 @@ chart.getCredits().setUrl("https://www.anychart.com/buy/");
 
 ### Logo
 
-Logo picture can be adjusted as well. Use ```logoScr()``` method to set custom image.
+Logo picture can be adjusted as well. Use ```setLogoScr()``` method to set custom image.
 
 ```java
 chart.getCredits().setLogoSrc("https://static.anychart.com/images/github.png");
