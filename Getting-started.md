@@ -8,6 +8,11 @@ Create a new project and select appropriate API level (AnyChart library for Andr
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_1.png" alt="Create new project">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Select API level</h3>
             <hr>          
@@ -24,6 +29,11 @@ Add an empty Activity and put in layout and Activity name.
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_6.png" alt="Create new project">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Customize Activity</h3>
             <hr>          
@@ -56,6 +66,11 @@ dependencies {
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_3.png" alt="Add repository in your root build.gradle">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Add the dependency and sync the project</h3>
             <hr>          
@@ -127,10 +142,15 @@ Build and run your app.
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_10.png" alt="Build and run">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Running App</h3>
             <hr>          
-            <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_5.png" alt="Running app">
+            <img height="50%" src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/create_project_5.png" alt="Running app">
         </td>
     </tr>
 </table>
