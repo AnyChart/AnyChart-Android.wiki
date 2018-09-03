@@ -81,7 +81,7 @@ dependencies {
 
 Add AnyChart view to the Activity layout.
 ```xml
-<com.anychart.anychart.AnyChartView
+<com.anychart.AnyChartView
         android:id="@+id/any_chart_view"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -124,11 +124,11 @@ anyChartView.setChart(pie);
 
 Make sure you have these package imports at the top of your Activity file.
 ```java
-import com.anychart.anychart.AnyChart;
-import com.anychart.anychart.AnyChartView;
-import com.anychart.anychart.DataEntry;
-import com.anychart.anychart.Pie;
-import com.anychart.anychart.ValueDataEntry;
+import com.anychart.AnyChart;
+import com.anychart.AnyChartView;
+import com.anychart.DataEntry;
+import com.anychart.Pie;
+import com.anychart.ValueDataEntry;
 
 import java.util.ArrayList;
 import java.util.List;
