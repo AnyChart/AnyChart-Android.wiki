@@ -21,11 +21,21 @@ Run the project.
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/running_demos_2.png" alt="Run project">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Select Chart</h3>
             <hr>          
             <img src="https://github.com/AnyChart/AnyChart-Android/blob/master/img/running_demos_3.png" alt="Select Chart">
         </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
         <td>
             <h3 align="center">Running App</h3>
             <hr>          
