@@ -1,4 +1,4 @@
-After adding AnyChartViews in your layout, you should find particular AnyChartView for which chart should be created and set it active.
+After adding AnyChartViews in your layout, you should find particular AnyChartView which includes an existing and active chart.
 
 ```java
 AnyChartView anyChartView = findViewById(R.id.any_chart_view);
@@ -20,7 +20,7 @@ pie.title("Fruits imported in 2015 (in kg)");
 anyChartView.setChart(pie);
 ```
 
-After you have done all manipulations with first chart, you should do exactly the same thing for the next one. Find AnyChartView and set it active.
+After you have done all manipulations with the first chart, you should do exactly the same thing for the next one. Find AnyChartView and set it active.
 
 ```java
 AnyChartView anyChartView1 = findViewById(R.id.any_chart_view1);
@@ -40,7 +40,7 @@ pie1.data(data1);
 anyChartView1.setChart(pie1);
 ```
 
-If you need to change chart data after charts is rendered, you should first set its AnyChartView active and only after that apply new data.
+After adding AnyChartViews in your layout, you should find and set as active particular AnyChartView for which a chart should be created.
 
 ```java
 APIlib.getInstance().setActiveAnyChartView(anyChartView);
