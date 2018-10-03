@@ -1,4 +1,4 @@
-After adding AnyChartViews in your layout, you should find particular AnyChartView which includes an existing and active chart.
+After adding AnyChartViews in your layout, you should find and set as active particular AnyChartView for which a chart should be created.
 
 ```java
 AnyChartView anyChartView = findViewById(R.id.any_chart_view);
