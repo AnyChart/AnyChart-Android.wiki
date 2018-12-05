@@ -55,7 +55,7 @@ allprojects {
 Then add the dependency to the **module build.gradle** and synchronize project with Gradle.
 ```Groovy
 dependencies {
-        implementation 'com.github.AnyChart:AnyChart-Android:1.0.6'
+        implementation 'com.github.AnyChart:AnyChart-Android:1.0.8'
 }
 ```
 
