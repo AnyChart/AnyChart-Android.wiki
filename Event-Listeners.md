@@ -1,4 +1,4 @@
-In AnyChart charting library, when user interacts with a chart, there's an event object that represents the user's actions. Events are distributed to the chart elements (title, legend, axis, etc.), and to make those elements respond to events, you should attach event listeners to them. 
+In AnyChart charting library, when a user interacts with a chart, there's an event object that represents the user's actions. Events are distributed to the chart elements (title, legend, axis, etc.), and to make those elements respond to events, you should attach event listeners to them. 
 
 Listeners are able to tell some extra information about the point.
 
@@ -20,7 +20,7 @@ data.add(new CustomDataEntry("Apples", 20, "black"));
 data.add(new CustomDataEntry("Pears", 30, "green"));
 data.add(new CustomDataEntry("Bananas", 40, "red"));
 
-pie.setData(data);
+pieChart.setData(data);
 
 pieChart.setOnClickListener(new ListenersInterface.OnClickListener(new String[]{"x", "value", "color"}) {
     @Override
