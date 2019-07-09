@@ -46,7 +46,7 @@ chart.credits().enabled(false);
 When you purchase a license to AnyChart 8 you receive an access to your customer area and a license key. AnyChart trial is fully functional, but you are limited in the ways you can use trial version and you may not remove credits from the charts. To register your copy and enable credits removal put this in your code:
 
 ```java
-anyChartView.setLicenseKey("YOUR-LICENSE-KEY");
+anyChartView.setLicenceKey("YOUR-LICENSE-KEY");
 ```
 
 To purchase a license proceed to [Buy AnyChart page](https://www.anychart.com/buy/).
