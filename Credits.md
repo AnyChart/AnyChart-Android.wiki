@@ -3,34 +3,34 @@
 Credits is a single object shown as a watermark in the right bottom corner of any chart. It consists of four elements: text, tooltip (alt), URL and picture. If you want to customize any part of credits placed in your chart, you can purchase a license at [AnyChart Website](https://www.anychart.com/buy/).
 
 ### Text
-Credits text can be changed by using ```setText()``` method:
+Credits text can be changed by using ```text()``` method:
 
 ```java
-chart.getCredits().setText("Company");
+chart.credits().text("Company");
 ```
 
 ### Tooltip
 
-Tooltip is shown when a credits is hovered. It can be adjusted with ```setAlt()``` method.
+Tooltip is shown when a credits is hovered. It can be adjusted with ```alt()``` method.
 
 ```java
-chart.getCredits().setAlt("Custom tooltip");
+chart.credits().alt("Custom tooltip");
 ```
 
 ### URL
 
-Credits acts as a link. By default it references to [AnyChart Site](https://www.anychart.com/). You can change it using ```setUrl()``` method.
+Credits acts as a link. By default it references to [AnyChart Site](https://www.anychart.com/). You can change it using ```url()``` method.
 
 ```java
-chart.getCredits().setUrl("https://www.anychart.com/buy/");
+chart.credits().url("https://www.anychart.com/buy/");
 ```
 
 ### Logo
 
-Logo picture can be adjusted as well. Use ```setLogoScr()``` method to set custom image.
+Logo picture can be adjusted as well. Use ```logoSrc()``` method to set custom image.
 
 ```java
-chart.getCredits().setLogoSrc("https://static.anychart.com/images/github.png");
+chart.credits().logoSrc("https://static.anychart.com/images/github.png");
 ```
 
 ### Disable
@@ -38,7 +38,7 @@ chart.getCredits().setLogoSrc("https://static.anychart.com/images/github.png");
 To disable credits just put this in your code, but remember: it will work only if you have a license key.
 
 ```java
-chart.getCredits().setEnabled(false);
+chart.credits().enabled(false);
 ```
 
 ### License
